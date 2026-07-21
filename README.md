@@ -24,19 +24,6 @@
   - Anthropic 兼容 Messages API
   - DeepSeek Anthropic 兼容 API
 
-## 使用截图
-
-CLI 帮助信息：
-
-![buco help](assets/screenshots/buco-help.png)
-
-启动界面：
-
-![buco start](assets/screenshots/buco-start.png)
-
-REPL 内置命令与会话路径：
-
-![buco repl](assets/screenshots/buco-repl.png)
 
 ## 安装
 
